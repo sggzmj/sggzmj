@@ -1,191 +1,191 @@
-#EXTM3U x-tvg-url=https://testingcf.jsdelivr.net/gh/litiande03/epg@master/pl.xml.gz,https://raw.githubusercontent.com/litiande03/epg/master/pl.xml.gz
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV1.png",CCTV1
+#EXTM3U x-tvg-url=https://gcore.jsdelivr.net/gh/litiande03/epg@master/pl.xml.gz,https://testingcf.jsdelivr.net/gh/litiande03/epg@master/pl.xml.gz
+#EXTINF:-1 tvg-id="CCTV-1 综合" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV1.png",CCTV1
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001068/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV1.png",CCTV1
+#EXTINF:-1 tvg-id="CCTV-1 综合" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV1.png",CCTV1
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001018/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV2.png",CCTV2
+#EXTINF:-1 tvg-id="CCTV-2 财经" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV2.png",CCTV2
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001021/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV2.png",CCTV2
+#EXTINF:-1 tvg-id="CCTV-2 财经" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV2.png",CCTV2
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001840/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV2.png",CCTV2
+#EXTINF:-1 tvg-id="CCTV-2 财经" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV2.png",CCTV2
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001293/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV3.png",CCTV3
+#EXTINF:-1 tvg-id="CCTV-3 综艺" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV3.png",CCTV3
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001598/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV3.png",CCTV3
+#EXTINF:-1 tvg-id="CCTV-3 综艺" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV3.png",CCTV3
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002925/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4.png",CCTV4
+#EXTINF:-1 tvg-id="CCTV-4 中文国际" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4.png",CCTV4
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001015/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4.png",CCTV4
+#EXTINF:-1 tvg-id="CCTV-4 中文国际" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4.png",CCTV4
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001290/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV5.png",CCTV5
+#EXTINF:-1 tvg-id="CCTV-5 体育" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV5.png",CCTV5
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001850/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV5.png",CCTV5
+#EXTINF:-1 tvg-id="CCTV-5 体育" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV5.png",CCTV5
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002935/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV5.png",CCTV5
-http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001274/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV5+.png",CCTV5+
+#EXTINF:-1 tvg-id="CCTV-5+ 体育赛事" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV5+.png",CCTV5+
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001008/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV5+.png",CCTV5+
+#EXTINF:-1 tvg-id="CCTV-5+ 体育赛事" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV5+.png",CCTV5+
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002945/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV6.png",CCTV6
+#EXTINF:-1 tvg-id="CCTV-6 电影" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV6.png",CCTV6
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001859/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV6.png",CCTV6
+#EXTINF:-1 tvg-id="CCTV-6 电影" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV6.png",CCTV6
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002936/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV7.png",CCTV7
+#EXTINF:-1 tvg-id="CCTV-7 国防 军事" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV7.png",CCTV7
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001017/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV7.png",CCTV7
+#EXTINF:-1 tvg-id="CCTV-7 国防 军事" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV7.png",CCTV7
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001291/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV8.png",CCTV8
+#EXTINF:-1 tvg-id="CCTV-8 电视剧" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV8.png",CCTV8
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001869/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV8.png",CCTV8
+#EXTINF:-1 tvg-id="CCTV-8 电视剧" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV8.png",CCTV8
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002955/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV9.png",CCTV9
+#EXTINF:-1 tvg-id="CCTV-9 记录" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV9.png",CCTV9
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001023/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV9.png",CCTV9
+#EXTINF:-1 tvg-id="CCTV-9 记录" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV9.png",CCTV9
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001294/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV10.png",CCTV10
+#EXTINF:-1 tvg-id="CCTV-10 科教" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV10.png",CCTV10
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001011/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV10.png",CCTV10
+#EXTINF:-1 tvg-id="CCTV-10 科教" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV10.png",CCTV10
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001288/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV11.png",CCTV11
+#EXTINF:-1 tvg-id="CCTV-11 戏曲" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV11.png",CCTV11
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001012/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV11.png",CCTV11
+#EXTINF:-1 tvg-id="CCTV-11 戏曲" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV11.png",CCTV11
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001327/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV12.png",CCTV12
+#EXTINF:-1 tvg-id="CCTV-12 社会与法" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV12.png",CCTV12
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001013/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV12.png",CCTV12
+#EXTINF:-1 tvg-id="CCTV-12 社会与法" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV12.png",CCTV12
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001289/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV13.png",CCTV13
+#EXTINF:-1 tvg-id="CCTV-13 新闻" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV13.png",CCTV13
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001014/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV13.png",CCTV13
+#EXTINF:-1 tvg-id="CCTV-13 新闻" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV13.png",CCTV13
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001328/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV14.png",CCTV14
+#EXTINF:-1 tvg-id="CCTV-14 少儿" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV14.png",CCTV14
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001019/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV14.png",CCTV14
+#EXTINF:-1 tvg-id="CCTV-14 少儿" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV14.png",CCTV14
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001292/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV15.png",CCTV15
+#EXTINF:-1 tvg-id="CCTV-15 音乐" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV15.png",CCTV15
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001020/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV16.png",CCTV16
+#EXTINF:-1 tvg-id="CCTV-16 奥林匹克" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV16.png",CCTV16
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002395/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV16.png",CCTV16
+#EXTINF:-1 tvg-id="CCTV-16 奥林匹克" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV16.png",CCTV16
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001275/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV17.png",CCTV17
+#EXTINF:-1 tvg-id="CCTV-17 农业 农村" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV17.png",CCTV17
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001295/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV17.png",CCTV17
+#EXTINF:-1 tvg-id="CCTV-17 农业 农村" group-title="央视标清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV17.png",CCTV17
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001301/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4K.png",CCTV4K
+#EXTINF:-1 tvg-id="CCTV-4K" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4K.png",CCTV4K
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001276/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/北京卫视.png",北京卫视
+#EXTINF:-1 tvg-id="贵州卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/贵州卫视.png",贵州卫视4K
+http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001274/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-id="北京卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/北京卫视.png",北京卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001025/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/浙江卫视.png",浙江卫视 
+#EXTINF:-1 tvg-id="浙江卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/浙江卫视.png",浙江卫视 
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001026/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/湖南卫视.png",湖南卫视
+#EXTINF:-1 tvg-id="湖南卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/湖南卫视.png",湖南卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001027/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/东方卫视.png",东方卫视
+#EXTINF:-1 tvg-id="东方卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/东方卫视.png",东方卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001028/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/深圳卫视.png",深圳卫视
+#EXTINF:-1 tvg-id="深圳卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/深圳卫视.png",深圳卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001029/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/深圳卫视.png",深圳卫视
+#EXTINF:-1 tvg-id="深圳卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/深圳卫视.png",深圳卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001060/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/黑龙江卫视.png",黑龙江卫视
+#EXTINF:-1 tvg-id="黑龙江卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/黑龙江卫视.png",黑龙江卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001030/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/广东卫视.png",广东卫视
+#EXTINF:-1 tvg-id="广东卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/广东卫视.png",广东卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001031/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/江苏卫视.png",江苏卫视
+#EXTINF:-1 tvg-id="江苏卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/江苏卫视.png",江苏卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001032/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/凤凰卫视.png",凤凰中文
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002275/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/凤凰资讯.png",凤凰资讯
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002187/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/青海卫视.png",青海卫视
+#EXTINF:-1 tvg-id="青海卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/青海卫视.png",青海卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001033/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/北京卫视.png",北京卫视
+#EXTINF:-1 tvg-id="北京卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/北京卫视.png",北京卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001034/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/内蒙古卫视.png",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/内蒙古卫视.png",内蒙古卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001035/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/四川卫视.png",四川卫视
+#EXTINF:-1 tvg-id="四川卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/四川卫视.png",四川卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001036/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/天津卫视.png",天津卫视
+#EXTINF:-1 tvg-id="天津卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/天津卫视.png",天津卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001037/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/天津卫视.png",天津卫视
+#EXTINF:-1 tvg-id="天津卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/天津卫视.png",天津卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001343/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/山西卫视.png",山西卫视
+#EXTINF:-1 tvg-id="山西卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/山西卫视.png",山西卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001038/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/河北卫视.png",河北卫视
+#EXTINF:-1 tvg-id="河北卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/河北卫视.png",河北卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001039/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/江苏卫视.png",江苏卫视
+#EXTINF:-1 tvg-id="江苏卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/江苏卫视.png",江苏卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001040/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/东方卫视.png",东方卫视
+#EXTINF:-1 tvg-id="东方卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/东方卫视.png",东方卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001041/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/湖南卫视.png",湖南卫视
+#EXTINF:-1 tvg-id="湖南卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/湖南卫视.png",湖南卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001042/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/辽宁卫视.png",辽宁卫视
+#EXTINF:-1 tvg-id="辽宁卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/辽宁卫视.png",辽宁卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001043/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/辽宁卫视.png",辽宁卫视
+#EXTINF:-1 tvg-id="辽宁卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/辽宁卫视.png",辽宁卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001296/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/东南卫视.png",东南卫视
+#EXTINF:-1 tvg-id="东南卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/东南卫视.png",东南卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001044/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/江西卫视.png",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/江西卫视.png",江西卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001045/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/云南卫视.png",云南卫视
+#EXTINF:-1 tvg-id="云南卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/云南卫视.png",云南卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001046/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/新疆卫视.png",新疆卫视
+#EXTINF:-1 tvg-id="新疆卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/新疆卫视.png",新疆卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001047/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/贵州卫视.png",贵州卫视
+#EXTINF:-1 tvg-id="贵州卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/贵州卫视.png",贵州卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001048/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/吉林卫视.png",吉林卫视
+#EXTINF:-1 tvg-id="吉林卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/吉林卫视.png",吉林卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001049/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/重庆卫视.png",重庆卫视
+#EXTINF:-1 tvg-id="重庆卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/重庆卫视.png",重庆卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001050/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/重庆卫视.png",重庆卫视
+#EXTINF:-1 tvg-id="重庆卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/重庆卫视.png",重庆卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001297/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/安徽卫视.png",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/安徽卫视.png",安徽卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001051/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/安徽卫视.png",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/安徽卫视.png",安徽卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001298/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/浙江卫视.png",浙江卫视
+#EXTINF:-1 tvg-id="浙江卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/浙江卫视.png",浙江卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001052/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/山东卫视.png",山东卫视
+#EXTINF:-1 tvg-id="山东卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/山东卫视.png",山东卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001053/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/山东卫视.png",山东卫视
+#EXTINF:-1 tvg-id="山东卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/山东卫视.png",山东卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001341/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/广西卫视.png",广西卫视
+#EXTINF:-1 tvg-id="广西卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/广西卫视.png",广西卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001054/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/海南卫视.png",海南卫视
+#EXTINF:-1 tvg-id="海南卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/海南卫视.png",海南卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001055/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/河南卫视.png",河南卫视
+#EXTINF:-1 tvg-id="河南卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/河南卫视.png",河南卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001056/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/湖北卫视.png",湖北卫视
+#EXTINF:-1 tvg-id="湖北卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/湖北卫视.png",湖北卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001057/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/湖北卫视.png",湖北卫视
+#EXTINF:-1 tvg-id="湖北卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/湖北卫视.png",湖北卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001299/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/广东卫视.png",广东卫视
+#EXTINF:-1 tvg-id="广东卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/广东卫视.png",广东卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001058/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/甘肃卫视.png",甘肃卫视
+#EXTINF:-1 tvg-id="甘肃卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/甘肃卫视.png",甘肃卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001059/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/宁夏卫视.png",宁夏卫视
+#EXTINF:-1 tvg-id="宁夏卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/宁夏卫视.png",宁夏卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001061/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/安徽卫视.png",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/安徽卫视.png",安徽卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001283/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/西藏卫视.png",西藏卫视
+#EXTINF:-1 tvg-id="西藏卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/西藏卫视.png",西藏卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001302/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/兵团卫视.png",兵团卫视
+#EXTINF:-1 tvg-id="兵团卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/兵团卫视.png",兵团卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001304/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/厦门卫视.png",厦门卫视
+#EXTINF:-1 tvg-id="厦门卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/厦门卫视.png",厦门卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001306/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/延边卫视.png",延边卫视
+#EXTINF:-1 tvg-id="吉林延边卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/延边卫视.png",延边卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001307/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/安多卫视.png",安多卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001311/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/三沙卫视.png",三沙卫视
+#EXTINF:-1 tvg-id="三沙卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/三沙卫视.png",三沙卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002801/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/农林卫视.png",陕西农林卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001312/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/康巴卫视.png",康巴卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001313/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/陕西卫视.png",陕西卫视
+#EXTINF:-1 tvg-id="陕西卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/陕西卫视.png",陕西卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002965/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/陕西卫视.png",陕西卫视
+#EXTINF:-1 tvg-id="陕西卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/陕西卫视.png",陕西卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001062/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="专题频道" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CHC动作电影.png",CHC动作电影
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002055/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -427,43 +427,43 @@ http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001064/index.m3
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001309/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="教育频道" tvg-logo="https://github.com/mursor1985/epg/blob/main/logo/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B24%E5%8F%B0.png",中国教育4台
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001308/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/嘉佳卡通.png",嘉佳卡通
+#EXTINF:-1 tvg-id="嘉佳卡通" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/嘉佳卡通.png",嘉佳卡通
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001310/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/金鹰卡通.png",金鹰卡通
+#EXTINF:-1 tvg-id="金鹰卡通" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/金鹰卡通.png",金鹰卡通
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001067/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/优漫卡通.png",优漫卡通
+#EXTINF:-1 tvg-id="优漫卡通" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/优漫卡通.png",优漫卡通
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001065/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/快乐垂钓.png",快乐垂钓
+#EXTINF:-1 tvg-id="快乐垂钓" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/快乐垂钓.png",快乐垂钓
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002264/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/茶频道.png",茶频道
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002305/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/老故事.png",老故事
+#EXTINF:-1 tvg-id="老故事" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/老故事.png",老故事
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001315/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/金鹰纪实.png",金鹰纪实
+#EXTINF:-1 tvg-id="金鹰纪实" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/金鹰纪实.png",金鹰纪实
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001699/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/女性时尚.png",CCTV女性时尚
+#EXTINF:-1 tvg-id="CCTV-女性时尚" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/女性时尚.png",CCTV女性时尚
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002475/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/世界地理.png",CCTV世界地理
+#EXTINF:-1 tvg-id="CCTV-世界地理" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/世界地理.png",CCTV世界地理
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002485/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/怀旧剧场.png",CCTV怀旧剧场
+#EXTINF:-1 tvg-id="CCTV-怀旧剧场" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/怀旧剧场.png",CCTV怀旧剧场
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002495/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/央视台球.png",CCTV央视台球
+#EXTINF:-1 tvg-id="CCTV-央视台球" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/央视台球.png",CCTV央视台球
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002496/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/高尔夫网球.png",CCTV高尔夫网球
+#EXTINF:-1 tvg-id="CCTV-高尔夫网球" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/高尔夫网球.png",CCTV高尔夫网球
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002497/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/第一剧场.png",CCTV第一剧场
+#EXTINF:-1 tvg-id="CCTV-第一剧场" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/第一剧场.png",CCTV第一剧场
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002498/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/风云足球.png",CCTV风云足球
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002499/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/风云剧场.png",CCTV风云剧场
+#EXTINF:-1 tvg-id="CCTV-风云剧场" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/风云剧场.png",CCTV风云剧场
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002505/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/兵器科技.png",CCTV兵器科技
+#EXTINF:-1 tvg-id="CCTV-兵器科技" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/兵器科技.png",CCTV兵器科技
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002515/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/风云音乐.png",CCTV风云音乐
+#EXTINF:-1 tvg-id="CCTV-风云音乐" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/风云音乐.png",CCTV风云音乐
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002525/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/央视文化精品.png",CCTV央视文化精品
+#EXTINF:-1 tvg-id="CCTV-央视文化精品" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/央视文化精品.png",CCTV央视文化精品
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002535/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-#EXTINF:-1 group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/电视指南.png",CCTV电视指南
+#EXTINF:-1 tvg-id="CCTV-电视指南" group-title="数字" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/电视指南.png",CCTV电视指南
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002545/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 group-title="专题频道" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/IHOT爱院线.png",iHOT爱院线
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000030630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000030630&livemode=1&stbId=3
@@ -499,7 +499,7 @@ http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000280630/index.
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000006000320630/index.m3u8?channel-id=wasusyt&Contentid=6000000006000320630&livemode=1&stbId=3
 #EXTINF:-1 group-title="专题频道" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/求索动物.png",求索动物
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000010046/index.m3u8?channel-id=wasusyt&Contentid=6000000002000010046&livemode=1&stbId=3
-#EXTINF:-1 group-title="专题频道" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/求索记录.png",求索记录
+#EXTINF:-1 tvg-id="求索纪录" group-title="专题频道" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/求索记录.png",求索记录
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000032052/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032052&livemode=1&stbId=3
 #EXTINF:-1 group-title="专题频道" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/求索科学.png",求索科学
 http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000032344/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032344&livemode=1&stbId=3
