@@ -81,7 +81,8 @@ def main():
         n = len(re.findall(r'<programme[^>]*channel="' + name + r'"', merged))
         print(f"      {name}: {n} 条")
     for c in ["CHC动作电影", "CHC高清电影", "CHC家庭影院"]:
-        print(f"      {c}: {len(re.findall(r'<programme[^>]*channel=\"'+c+r'\"', merged))} 条")
+        cnt = len(re.findall(r'<programme[^>]*channel="' + c + r'"', merged))
+        print("      %s: %d 条" % (c, cnt))
 
 
 if __name__ == "__main__":
