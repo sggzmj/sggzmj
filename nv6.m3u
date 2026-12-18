@@ -75,6 +75,12 @@ http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001295/index.m3
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001301/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-id="CCTV-4K" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4K.png",CCTV4K
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001276/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-id="CCTV-4K" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4K.png",CCTV4K(4K高清备用1)
+http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-4K" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4K.png",CCTV4K(4K高清备用2)
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227140/index.m3u8
+#EXTINF:-1 tvg-id="CCTV-4K" group-title="央视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/CCTV4K.png",CCTV4K(4K高清备用3)
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221227112/index.m3u8
 #EXTINF:-1 tvg-id="北京卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/北京卫视.png",北京卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001025/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-id="浙江卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/浙江卫视.png",浙江卫视 
@@ -83,6 +89,8 @@ http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001026/index.m3
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001027/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-id="东方卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/东方卫视.png",东方卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001028/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
+#EXTINF:-1 tvg-id="东方卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/东方卫视.png",东方卫视4K高清
+http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226011/index.m3u8
 #EXTINF:-1 tvg-id="深圳卫视" group-title="地方卫视高清" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/深圳卫视.png",深圳卫视
 http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001029/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 #EXTINF:-1 tvg-id="深圳卫视" group-title="地方卫视" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/深圳卫视.png",深圳卫视
